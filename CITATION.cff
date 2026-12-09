@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this deposit, please cite it as below."
+title: "Deposit for CMS-4214-P public comment, December 2026"
+type: software
+authors:
+  - family-names: Ilahi
+    given-names: Muhammad Hamza Bashir
+version: v1.1
+date-released: 2026-12-09
+doi: 10.5281/zenodo.25019351
+repository-code: "https://github.com/hamzailahi/providerpulse-cms-2026"
+license: MIT
+abstract: >-
+  Code and reports behind every figure in a public comment on CMS-4214-P.
+  Reproduce with node scripts/figures/figure_sheet.mjs (Node 22, no database
+  or network). Reports and documents are licensed CC BY 4.0; code is MIT.
